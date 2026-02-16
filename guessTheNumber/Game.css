@@ -1,0 +1,84 @@
+body {
+  padding: 0%;
+  margin: 0%;
+  background: #0f1220d3;
+  color: white;
+}
+.restart {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  text-align: center;
+}
+h3 {
+  margin-right: 5px;
+}
+
+.btn {
+  padding: 20px 20px;
+  background-color: aqua;
+  font-size: medium;
+  margin-top: 20px;
+  margin-left: 5px;
+}
+
+.numBox {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 60px;
+}
+
+.numResult {
+  /* display: ; */
+  text-align: center;
+  font-size: 25px;
+  color: white;
+  padding :4rem 8rem;
+  background-color: black;
+}
+
+.userInput {
+  height: 200px;
+  width: 200px;
+  margin-left: 50px;
+  /* background-color: palegoldenrod; */
+}
+
+input {
+  /* display: block; */
+  text-align: center;
+  margin-bottom: 10px;
+  padding: 20px 50px;
+  font-size: 30px;
+  background-color: #0f122071;
+  color: white;
+}
+
+.checkNum {
+  padding: 15px 25px;
+  margin-left: 30px;
+  background-color: gray;
+  color: white;
+}
+
+.UI {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.Result {
+  font-size: 20px;
+}
+
+.Attempt {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+.a {
+  display: inline;
+  
+}

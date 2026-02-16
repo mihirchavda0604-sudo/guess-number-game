@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="Game.css" />
+    <title>Guess The Number!</title>
+  </head>
+  <body>
+    <div class="restart">
+      <button class="btn" type="reset">Restart The Game!</button>
+      <h3>(Between 1 to 20)</h3>
+    </div>
+    <h1>--------GUESS THE NUMBER!--------</h1>
+
+    <div class="numBox"><p class="numResult">?</p></div>
+    <div class="UI">
+      <div class="userInput">
+        
+        <input type="number"  class="input" min="0" max="20" step="1" />
+        <button class="checkNum">Check!</button>
+      </div>
+
+      <div class="Result">
+        <p class="Guess">Start Guessing the number... 🤔</p>
+      </div>
+      <div class="Attempt">
+        <p class="a">Attempt Remaining :</p> 
+        <span class="showAttempt"></span>
+      </div>
+    </div>
+  </body>
+  <script src="GuessMyNumber.js"></script>
+</html>
